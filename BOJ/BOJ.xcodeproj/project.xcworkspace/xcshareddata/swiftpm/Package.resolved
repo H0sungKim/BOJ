@@ -1,0 +1,15 @@
+{
+  "originHash" : "41b4894cf735cd63fe9bb8d7592d98ce79b58d5ec87df41023df73864fecd545",
+  "pins" : [
+    {
+      "identity" : "xctestiokit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/H0sungKim/XCTestIOKit",
+      "state" : {
+        "revision" : "c62a69bfc4ce6e5d8bee0563a543f7b05bf837d0",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		966595B02F082252006464CE /* XCTestIOKit in Frameworks */ = {isa = PBXBuildFile; productRef = 966595AF2F082252006464CE /* XCTestIOKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		966E77702F050257005D2B86 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -49,24 +53,9 @@
 			);
 			target = 966E77642F0501E9005D2B86 /* P11720Test */;
 		};
-		966E77862F0574A9005D2B86 /* Exceptions for "Util" folder in "P11720Test" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				TestUtil.swift,
-			);
-			target = 966E77642F0501E9005D2B86 /* P11720Test */;
-		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		966E77742F05027C005D2B86 /* Util */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				966E77862F0574A9005D2B86 /* Exceptions for "Util" folder in "P11720Test" target */,
-			);
-			path = Util;
-			sourceTree = "<group>";
-		};
 		966E77782F0502A5005D2B86 /* 11720 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -90,6 +79,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				966595B02F082252006464CE /* XCTestIOKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -100,7 +90,6 @@
 			isa = PBXGroup;
 			children = (
 				966E77782F0502A5005D2B86 /* 11720 */,
-				966E77742F05027C005D2B86 /* Util */,
 				966E774D2F05017F005D2B86 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -151,6 +140,7 @@
 			);
 			name = P11720Test;
 			packageProductDependencies = (
+				966595AF2F082252006464CE /* XCTestIOKit */,
 			);
 			productName = P11720Test;
 			productReference = 966E77652F0501E9005D2B86 /* P11720Test.xctest */;
@@ -183,6 +173,9 @@
 			);
 			mainGroup = 966E77432F05017F005D2B86;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				966595AE2F082252006464CE /* XCRemoteSwiftPackageReference "XCTestIOKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 966E774D2F05017F005D2B86 /* Products */;
 			projectDirPath = "";
@@ -443,6 +436,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		966595AE2F082252006464CE /* XCRemoteSwiftPackageReference "XCTestIOKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/H0sungKim/XCTestIOKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		966595AF2F082252006464CE /* XCTestIOKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 966595AE2F082252006464CE /* XCRemoteSwiftPackageReference "XCTestIOKit" */;
+			productName = XCTestIOKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 966E77442F05017F005D2B86 /* Project object */;
 }
